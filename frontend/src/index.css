@@ -1,0 +1,127 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #f5f6fa;
+  color: #1a1a2e;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: #1a1a2e;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 500;
+}
+
+.navbar a:first-child {
+  margin-left: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.auth-container, .verify-container {
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 32px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.auth-container form, .verify-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2c3e70;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1a1a2e;
+}
+
+.error {
+  color: #e63946;
+  font-size: 13px;
+}
+
+.dashboard {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.cert-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.cert-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.cert-card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.cert-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.status {
+  font-size: 13px;
+  color: #2c3e70;
+  margin-bottom: 12px;
+}
+
+.verify-result {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+.verify-result.valid {
+  background: #e6f9ed;
+  border: 1px solid #34c759;
+}
+
+.verify-result.invalid {
+  background: #fdecec;
+  border: 1px solid #e63946;
+}
